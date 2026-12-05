@@ -8,7 +8,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const LIMIT = 140;
 
+// Pass 2: "my water" keeps it in the cooker's voice (criterion 1); end the
+// line on "knuckle" so the ambush is the final word (criterion 4).
 const candidates: string[] = [
+  "Twelve years of watching you measure my water by the knuckle, and you have never once used the same knuckle.",
   "Twelve years of watching you measure water by the knuckle method, and I have never seen the same knuckle twice.",
   "Nine years I've cooked your rice to the gram, and you still rinse it like it's lying to you.",
   "Every night you press quick cook, then eat standing at the counter; the chair and I have started talking.",
